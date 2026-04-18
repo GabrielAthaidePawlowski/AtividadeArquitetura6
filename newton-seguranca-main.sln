@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NewtonSegurancaAPI", "NewtonSegurancaAPI.csproj", "{FF722952-8150-CDD5-6C13-85CE0FA45C53}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF722952-8150-CDD5-6C13-85CE0FA45C53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF722952-8150-CDD5-6C13-85CE0FA45C53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF722952-8150-CDD5-6C13-85CE0FA45C53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF722952-8150-CDD5-6C13-85CE0FA45C53}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF1290CF-76CC-43C2-8C66-7B6D3AF238E6}
+	EndGlobalSection
+EndGlobal
